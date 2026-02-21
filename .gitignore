@@ -8,7 +8,43 @@
 *.iml
 .DS_Store
 
-# The following files are generated/updated by vaadin-maven-plugin
+# OS junk files
+Thumbs.db
+
+# Editors/IDEs
+.fleet/
+.history/
+
+# Frontend build artifacts and caches
+dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+.turbo/
+.eslintcache
+.stylelintcache
+.next/
+out/
+.nuxt/
+.svelte-kit/
+.angular/
+
+# Package managers and caches
 node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Hosting/platform local dirs
+.vercel/
+.netlify/
+
+# The following files are generated/updated by vaadin-maven-plugin
 src/main/frontend/generated/
 vite.generated.ts
